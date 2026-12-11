@@ -219,6 +219,24 @@ Open the local URL displayed by Vite in your browser.
 
 Open the `.pbix` file inside the `powerbi` folder using Power BI Desktop.
 
+## Project Screenshots
+
+### 1. Power BI – Bank Customer Churn Analysis
+
+![Bank Customer Churn Analysis](screenshots/powerbi_churn_analysis.png)
+
+### 2. Power BI – Customer Risk Insights
+
+![Customer Risk Insights](screenshots/powerbi_risk_insights.png)
+
+### 3. React – Customer Prediction Form
+
+![Customer Prediction Form](screenshots/react_customer_form.png)
+
+### 4. React – High Risk Prediction
+
+![High Risk Prediction](screenshots/react_high_risk_prediction.png)
+
 ## Future Improvements
 
 - Add an AI-powered natural language interface for business questions.
