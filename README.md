@@ -176,8 +176,9 @@ Bank_Customer_Churn_Project/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Bank_Customer_Churn_Project
+git clone https://github.com/nitikathakur892-maker/Bank-Customer-Churn-Intelligence-Platform.git
+
+cd Bank-Customer-Churn-Intelligence-Platform
 ```
 
 ### 2. Install Python Dependencies
