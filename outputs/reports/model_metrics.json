@@ -1,0 +1,8 @@
+{
+    "Best Model": "Random Forest",
+    "Accuracy": 0.8405,
+    "Precision": 0.6122448979591837,
+    "Recall": 0.5896805896805897,
+    "F1 Score": 0.6007509386733417,
+    "ROC AUC": 0.8484501450603146
+}
